@@ -1,0 +1,55 @@
+{
+ "pretrained_main_test": {
+  "motorbike": {
+   "mAP50": 0.748,
+   "mAP50_95": 0.228
+  }
+ },
+ "finetuned_main_test": {
+  "motorbike": {
+   "mAP50": 0.0,
+   "mAP50_95": 0.0
+  },
+  "all": {
+   "mAP50": 0.0,
+   "mAP50_95": 0.0
+  }
+ },
+ "splits": {
+  "train": [
+   0.0,
+   14.5
+  ],
+  "val": [
+   14.5,
+   15.0
+  ],
+  "test": [
+   15.5,
+   30.0
+  ]
+ },
+ "step": 3,
+ "epochs": 40,
+ "imgsz": 1024,
+ "pretrained_hard": {
+  "bicycle": {
+   "mAP50": 0.093,
+   "mAP50_95": 0.043
+  },
+  "motorbike": {
+   "mAP50": 0.134,
+   "mAP50_95": 0.053
+  }
+ },
+ "finetuned_hard": {
+  "bicycle": {
+   "mAP50": 0.0,
+   "mAP50_95": 0.0
+  },
+  "motorbike": {
+   "mAP50": 0.0,
+   "mAP50_95": 0.0
+  }
+ }
+}

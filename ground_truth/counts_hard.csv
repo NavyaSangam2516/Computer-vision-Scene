@@ -1,0 +1,5 @@
+time,cls,direction,note
+0.0,motorbike,L->R,
+5.5,bicycle,L->R,
+18.5,motorbike,R->L,looks like a scooter
+22.5,motorbike,R->L,looks like a scooter

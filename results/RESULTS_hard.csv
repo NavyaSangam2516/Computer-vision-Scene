@@ -1,0 +1,10 @@
+,bicycle L->R,bicycle R->L,motorbike L->R,motorbike R->L,total L->R,total R->L,abs err (per class),abs err (total),err % (total),seconds,cost $
+Ground truth (hand),1.0,0.0,1.0,2.0,2.0,2.0,0.0,0.0,0.0,,
+Classical MOG2,,,,,5.0,1.0,,4.0,100.0,14.7,0.0
+"Classical MOG2, warmup_s=8.0",,,,,1.0,0.0,,3.0,75.0,14.7,0.0
+Pretrained YOLO11n + ByteTrack,0.0,0.0,1.0,0.0,1.0,0.0,3.0,3.0,75.0,12.9,0.0
+Fine-tuned YOLO11n + ByteTrack,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,100.0,15.1,0.0
+Fine-tuned YOLO11n + BoT-SORT,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4.0,100.0,16.0,0.0
+Gemini run 0,3.0,6.0,3.0,2.0,6.0,8.0,10.0,10.0,250.0,64.1,0.0
+Gemini run 1,1.0,0.0,1.0,0.0,2.0,0.0,2.0,2.0,50.0,37.7,0.0
+Gemini run 2,1.0,0.0,1.0,1.0,2.0,1.0,1.0,1.0,25.0,13.8,0.0

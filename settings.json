@@ -1,0 +1,62 @@
+{
+ "LINE": [
+  [
+   288,
+   0
+  ],
+  [
+   288,
+   1024
+  ]
+ ],
+ "DIRECTIONS": [
+  "L->R",
+  "R->L"
+ ],
+ "MARGIN": 8,
+ "ROI": [
+  0,
+  470,
+  576,
+  800
+ ],
+ "IMGSZ": 1024,
+ "SPLITS": {
+  "train": [
+   0.0,
+   14.5
+  ],
+  "val": [
+   14.5,
+   15.0
+  ],
+  "test": [
+   15.5,
+   30.0
+  ]
+ },
+ "STEP": 3,
+ "CLASSICAL": {
+  "history": 300,
+  "var_threshold": 32,
+  "min_area": 300,
+  "max_area": null,
+  "margin": 8,
+  "warmup_s": 2.0
+ },
+ "CLASSICAL_MAXAREA": {
+  "history": 300,
+  "var_threshold": 32,
+  "min_area": 300,
+  "max_area": null,
+  "margin": 8,
+  "warmup_s": 8.0
+ },
+ "TRACKER": {
+  "track_high_thresh": 0.5,
+  "track_low_thresh": 0.1,
+  "new_track_thresh": 0.6,
+  "track_buffer": 30,
+  "match_thresh": 0.8
+ }
+}

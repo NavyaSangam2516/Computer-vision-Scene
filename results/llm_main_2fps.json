@@ -1,0 +1,20 @@
+{
+ "total": {
+  "bicycle": {
+   "L->R": 2,
+   "R->L": 0
+  },
+  "motorbike": {
+   "L->R": 2,
+   "R->L": 0
+  }
+ },
+ "seconds": 11.71,
+ "tokens_in": null,
+ "tokens_out": null,
+ "cost_usd": 0.0,
+ "model": "gemini-3-flash-preview",
+ "every_s": 0.5,
+ "parsed": true,
+ "note": "Rebuilt from the printed outputs of notebook 02 (Colab run, model gemini-3-flash-preview, free tier); the original JSON stayed in Google Drive."
+}

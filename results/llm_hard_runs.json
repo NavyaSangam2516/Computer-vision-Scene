@@ -1,0 +1,62 @@
+[
+ {
+  "total": {
+   "bicycle": {
+    "L->R": 3,
+    "R->L": 6
+   },
+   "motorbike": {
+    "L->R": 3,
+    "R->L": 2
+   }
+  },
+  "seconds": 64.1,
+  "tokens_in": null,
+  "tokens_out": null,
+  "cost_usd": 0.0,
+  "model": "gemini-3-flash-preview",
+  "every_s": 1.0,
+  "parsed": true,
+  "note": "Rebuilt from the printed outputs of notebook 02 (Colab run, model gemini-3-flash-preview, free tier); the original JSON stayed in Google Drive."
+ },
+ {
+  "total": {
+   "bicycle": {
+    "L->R": 1,
+    "R->L": 0
+   },
+   "motorbike": {
+    "L->R": 1,
+    "R->L": 0
+   }
+  },
+  "seconds": 37.7,
+  "tokens_in": null,
+  "tokens_out": null,
+  "cost_usd": 0.0,
+  "model": "gemini-3-flash-preview",
+  "every_s": 1.0,
+  "parsed": true,
+  "note": "Rebuilt from the printed outputs of notebook 02 (Colab run, model gemini-3-flash-preview, free tier); the original JSON stayed in Google Drive."
+ },
+ {
+  "total": {
+   "bicycle": {
+    "L->R": 1,
+    "R->L": 0
+   },
+   "motorbike": {
+    "L->R": 1,
+    "R->L": 1
+   }
+  },
+  "seconds": 13.8,
+  "tokens_in": null,
+  "tokens_out": null,
+  "cost_usd": 0.0,
+  "model": "gemini-3-flash-preview",
+  "every_s": 1.0,
+  "parsed": true,
+  "note": "Rebuilt from the printed outputs of notebook 02 (Colab run, model gemini-3-flash-preview, free tier); the original JSON stayed in Google Drive."
+ }
+]
